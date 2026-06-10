@@ -55,7 +55,8 @@ print("=" * 60)
 print("PHASE 1 — Data Cleaning")
 print("=" * 60)
 
-raw = pd.read_csv("transaction_dataset.csv", parse_dates=["transaction_date", "product_first_sold_date"])
+data_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "transaction_dataset.csv")
+raw = pd.read_csv(data_path, parse_dates=["transaction_date", "product_first_sold_date"])
 print(f"Raw rows loaded : {len(raw):,}")
 
 # ── Null audit ────────────────────────────────────────────────────────────────
@@ -150,7 +151,7 @@ print("\nRetention matrix shape:", matrix.shape)
 print(matrix.to_string())
 
 matrix.to_csv("output/cohort_retention_matrix.csv")
-print("\n→ Saved: output/cohort_retention_matrix.csv")
+print("\n-> Saved: output/cohort_retention_matrix.csv")
 
 # ── Key retention observations ────────────────────────────────────────────────
 long = retention.copy()
