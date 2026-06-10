@@ -159,12 +159,12 @@ long["cohort_month_str"] = long["cohort_month"].astype(str)
 # Best cohort at M+3 (≈ 90 days)
 idx3 = long[long["cohort_index"] == 3]["retention_pct"].idxmax()
 best_90 = long.loc[idx3]
-print(f"\nBest 90-day retention  : {best_90['cohort_month_str']} → {best_90['retention_pct']:.1f}%")
+print(f"\nBest 90-day retention  : {best_90['cohort_month_str']} -> {best_90['retention_pct']:.1f}%")
 
 # Best cohort at M+6 (≈ 180 days)
 idx6 = long[long["cohort_index"] == 6]["retention_pct"].idxmax()
 best_180 = long.loc[idx6]
-print(f"Best 180-day retention : {best_180['cohort_month_str']} → {best_180['retention_pct']:.1f}%")
+print(f"Best 180-day retention : {best_180['cohort_month_str']} -> {best_180['retention_pct']:.1f}%")
 
 
 # ══════════════════════════════════════════════════════════════════════════════
@@ -306,7 +306,7 @@ ax.set_ylabel("Cohort (Acquisition Month)")
 plt.tight_layout()
 plt.savefig("output/cohort_heatmap.png", dpi=150)
 plt.close()
-print("→ Saved: output/cohort_heatmap.png")
+print("-> Saved: output/cohort_heatmap.png")
 
 
 # ── 2. Cohort sizes ───────────────────────────────────────────────────────────
@@ -323,7 +323,7 @@ plt.xticks(rotation=30, ha="right")
 plt.tight_layout()
 plt.savefig("output/cohort_size_bar.png", dpi=150)
 plt.close()
-print("→ Saved: output/cohort_size_bar.png")
+print("-> Saved: output/cohort_size_bar.png")
 
 
 # ── 3. Brand revenue ──────────────────────────────────────────────────────────
@@ -338,7 +338,7 @@ ax.xaxis.set_major_formatter(mticker.FuncFormatter(lambda x, _: f"${x:,.0f}"))
 plt.tight_layout()
 plt.savefig("output/brand_revenue.png", dpi=150)
 plt.close()
-print("→ Saved: output/brand_revenue.png")
+print("-> Saved: output/brand_revenue.png")
 
 
 # ── 4. Revenue share by product line (pie) ───────────────────────────────────
@@ -358,7 +358,7 @@ ax.set_title("Revenue Share by Product Line", fontweight="bold", pad=20)
 plt.tight_layout()
 plt.savefig("output/product_line_revenue_share.png", dpi=150)
 plt.close()
-print("→ Saved: output/product_line_revenue_share.png")
+print("-> Saved: output/product_line_revenue_share.png")
 
 
 # ── 5. Order status split (bar) ───────────────────────────────────────────────
@@ -373,7 +373,7 @@ ax.set_xlabel("")
 plt.tight_layout()
 plt.savefig("output/order_status_split.png", dpi=150)
 plt.close()
-print("→ Saved: output/order_status_split.png")
+print("-> Saved: output/order_status_split.png")
 
 
 # ── 6. Top 5 profitable brands ────────────────────────────────────────────────
@@ -387,7 +387,7 @@ ax.xaxis.set_major_formatter(mticker.FuncFormatter(lambda x, _: f"${x:,.0f}"))
 plt.tight_layout()
 plt.savefig("output/top5_brands_profit.png", dpi=150)
 plt.close()
-print("→ Saved: output/top5_brands_profit.png")
+print("-> Saved: output/top5_brands_profit.png")
 
 
 # ── 7. Avg list price by product line ─────────────────────────────────────────
@@ -405,6 +405,6 @@ ax.legend()
 plt.tight_layout()
 plt.savefig("output/avg_price_by_product_line.png", dpi=150)
 plt.close()
-print("→ Saved: output/avg_price_by_product_line.png")
+print("-> Saved: output/avg_price_by_product_line.png")
 
-print("\n✓ All done. Outputs written to ./output/")
+print("\n* All done. Outputs written to ./output/")
