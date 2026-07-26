@@ -1,4 +1,4 @@
-# Data_Analytics_Project
+# Cohort_Analysis_Project
 > End-to-end cohort analysis built from scratch: synthetic data, SQL Server cleaning, Python analytics, and Matplotlib visualisations.
 ---
 
